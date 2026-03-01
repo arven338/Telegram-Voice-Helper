@@ -178,7 +178,7 @@ def cmd_start(message):
         "Commands:\n"
         "/start  — Show this message\n"
         "/reset  — Clear conversation history\n"
-        "/help   — Tips and usage",
+        "/help   — Tips and usage\n",
         "/image  – Image Generation"
     )
 
