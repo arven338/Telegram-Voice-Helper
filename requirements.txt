@@ -1,0 +1,6 @@
+pyTelegramBotAPI 
+g4f 
+SpeechRecognition 
+gTTS 
+pydub
+Pillow
